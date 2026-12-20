@@ -1,0 +1,184 @@
+﻿table,company_id,source_period,period_key,reason,details
+profitandloss,ADANIPORTS,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+profitandloss,ADANIPORTS,TTM,TTM,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,ASIANPAINT,Sep 2024,2024-09,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2013,2013-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2014,2014-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2015,2015-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2016,2016-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2017,2017-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2018,2018-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2019,2019-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2020,2020-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2021,2021-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2022,2022-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2023,2023-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,PNB,Mar 2024,2024-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,POWERGRID,Sep 2024,2024-09,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+balancesheet,TECHM,Sep 2024,2024-09,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,TCS,Mar-13,2013-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-14,2014-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-15,2015-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-16,2016-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-17,2017-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-18,2018-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-19,2019-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-20,2020-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-21,2021-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-22,2022-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-23,2023-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,TCS,Mar-24,2024-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2014,2014-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2015,2015-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2016,2016-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2017,2017-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2018,2018-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2019,2019-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2020,2020-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2021,2021-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2022,2022-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2023,2023-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,ABB,Mar 2024,2024-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+cashflow,BAJAJ-AUTO,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,BAJAJ-AUTO,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ABB,Mar 2014,2014-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2015,2015-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2016,2016-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2017,2017-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2018,2018-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2019,2019-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2020,2020-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2021,2021-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2022,2022-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2023,2023-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ABB,Mar 2024,2024-03,Ambiguous multiple distinct records,2 records retained separately; no ordinal series matching
+financial_ratios,ADANIPORTS,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ADANIPORTS,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,ASIANPAINT,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,BAJAJ-AUTO,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2013,2013-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2014,2014-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2015,2015-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2016,2016-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2017,2017-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2018,2018-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2019,2019-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2020,2020-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2021,2021-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2022,2022-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2023,2023-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,PNB,Mar 2024,2024-03,Exact duplicates collapsed in calculation,4 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,POWERGRID,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2013,2013-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2014,2014-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2015,2015-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2016,2016-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2017,2017-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2018,2018-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2019,2019-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2020,2020-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2021,2021-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2022,2022-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2023,2023-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+financial_ratios,TECHM,Mar 2024,2024-03,Exact duplicates collapsed in calculation,1 duplicate rows; source database unchanged
+cashflow,TVSMOTOR,2022-03,2022-03,Net cash flow formula discrepancy,reported=532.0; calculated=-128.0; anchor=UNAMBIGUOUS

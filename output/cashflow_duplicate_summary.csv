@@ -1,0 +1,24 @@
+company_id,year,record_count,identical_values
+ABB,Mar 2014,2,False
+ABB,Mar 2015,2,False
+ABB,Mar 2016,2,False
+ABB,Mar 2017,2,False
+ABB,Mar 2018,2,False
+ABB,Mar 2019,2,False
+ABB,Mar 2020,2,False
+ABB,Mar 2021,2,False
+ABB,Mar 2022,2,False
+ABB,Mar 2023,2,False
+ABB,Mar 2024,2,False
+BAJAJ-AUTO,Mar 2013,2,True
+BAJAJ-AUTO,Mar 2014,2,True
+BAJAJ-AUTO,Mar 2015,2,True
+BAJAJ-AUTO,Mar 2016,2,True
+BAJAJ-AUTO,Mar 2017,2,True
+BAJAJ-AUTO,Mar 2018,2,True
+BAJAJ-AUTO,Mar 2019,2,True
+BAJAJ-AUTO,Mar 2020,2,True
+BAJAJ-AUTO,Mar 2021,2,True
+BAJAJ-AUTO,Mar 2022,2,True
+BAJAJ-AUTO,Mar 2023,2,True
+BAJAJ-AUTO,Mar 2024,2,True

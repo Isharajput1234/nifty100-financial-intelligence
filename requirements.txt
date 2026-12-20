@@ -1,0 +1,32 @@
+
+# Data manipulation
+pandas
+numpy
+openpyxl
+
+# Database
+sqlalchemy
+
+# Data visualization and dashboard
+streamlit
+plotly
+
+# Machine learning
+scikit-learn
+
+# API development
+fastapi
+uvicorn
+
+# Testing and code quality
+pytest
+pytest-cov
+black
+ruff
+
+# PDF reports
+reportlab
+
+# Configuration
+pyyaml
+python-dotenv

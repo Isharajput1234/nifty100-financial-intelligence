@@ -1,0 +1,41 @@
+company_id,dataset,row_count,first_period,last_period,unique_periods
+ATGL,balancesheet,8,Mar 2018,Sep 2024,8
+ULTRACEMCO,balancesheet,13,Mar 2013,Sep 2024,13
+UNIONBANK,balancesheet,12,Mar 2013,Mar 2024,12
+UNITDSPR,balancesheet,13,2013,2024.5,13
+VEDL,balancesheet,13,2013,2024.5,13
+WIPRO,balancesheet,13,2013,2024.5,13
+ZOMATO,balancesheet,8,2018,2024.5,8
+ZYDUSLIFE,balancesheet,13,2013,2024.5,13
+AGTL,cashflow,7,Mar 2018,Mar 2024,7
+ULTRACEMCO,cashflow,12,Mar 2013,Mar 2024,12
+UNIONBANK,cashflow,12,Mar 2013,Mar 2024,12
+UNITDSPR,cashflow,12,Mar 2013,Mar 2024,12
+VBL,cashflow,12,Dec 2012,Dec 2023,12
+VEDL,cashflow,12,Mar 2013,Mar 2024,12
+WIPRO,cashflow,12,Mar 2013,Mar 2024,12
+ZOMATO,cashflow,5,Mar 2020,Mar 2024,5
+ZYDUSLIFE,cashflow,12,Mar 2013,Mar 2024,12
+ATGL,documents,16,,,0
+ULTRACEMCO,documents,16,,,0
+UNIONBANK,documents,16,,,0
+UNITDSPR,documents,16,,,0
+VBL,documents,16,,,0
+VEDL,documents,16,,,0
+WIPRO,documents,16,,,0
+ZOMATO,documents,16,,,0
+ZYDUSLIFE,documents,16,,,0
+ATGL,profitandloss,8,Mar 2018,TTM,8
+ULTRACEMCO,profitandloss,13,Mar 2013,TTM,13
+UNIONBANK,profitandloss,13,Mar 2013,TTM,13
+UNITDSPR,profitandloss,13,Mar 2013,TTM,13
+VBL,profitandloss,13,Dec 2012,TTM,13
+VEDL,profitandloss,13,Mar 2013,TTM,13
+WIPRO,profitandloss,13,Mar 2013,TTM,13
+ZOMATO,profitandloss,8,Mar 2018,TTM,8
+ZYDUSLIFE,profitandloss,13,Mar 2013,TTM,13
+ULTRACEMCO,financial_ratios,12,Mar 2013,Mar 2024,12
+UNIONBANK,financial_ratios,12,Mar 2013,Mar 2024,12
+ATGL,market_cap,6,2019,2024,6
+ATGL,stock_prices,60,2020-01-01,2024-12-01,60
+ATGL,sectors,1,,,0

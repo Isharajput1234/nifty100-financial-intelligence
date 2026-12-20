@@ -1,0 +1,756 @@
+﻿rule_id,rule_name,severity,table_name,row_id,company_id,period,details
+DQ02,Company ID exists in master,ERROR,balancesheet,1034,ZYDUSLIFE,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1035,ZYDUSLIFE,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1036,ZYDUSLIFE,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1037,ZYDUSLIFE,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1038,ZYDUSLIFE,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1039,ZYDUSLIFE,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1040,ZYDUSLIFE,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1041,ZYDUSLIFE,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1042,ZYDUSLIFE,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1043,ZYDUSLIFE,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1044,ZYDUSLIFE,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1045,ZYDUSLIFE,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1046,ZYDUSLIFE,2024.5,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1060,ZOMATO,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1061,ZOMATO,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1062,ZOMATO,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1063,ZOMATO,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1064,ZOMATO,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1065,ZOMATO,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1066,ZOMATO,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1067,ZOMATO,2024.5,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1068,WIPRO,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1069,WIPRO,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1070,WIPRO,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1071,WIPRO,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1072,WIPRO,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1073,WIPRO,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1074,WIPRO,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1075,WIPRO,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1076,WIPRO,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1077,WIPRO,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1078,WIPRO,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1079,WIPRO,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1080,WIPRO,2024.5,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1081,VEDL,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1082,VEDL,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1083,VEDL,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1084,VEDL,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1085,VEDL,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1086,VEDL,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1087,VEDL,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1088,VEDL,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1089,VEDL,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1090,VEDL,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1091,VEDL,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1092,VEDL,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1093,VEDL,2024.5,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1119,UNITDSPR,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1120,UNITDSPR,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1121,UNITDSPR,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1122,UNITDSPR,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1123,UNITDSPR,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1124,UNITDSPR,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1125,UNITDSPR,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1126,UNITDSPR,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1127,UNITDSPR,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1128,UNITDSPR,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1129,UNITDSPR,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1130,UNITDSPR,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1131,UNITDSPR,2024.5,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1132,UNIONBANK,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1133,UNIONBANK,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1134,UNIONBANK,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1135,UNIONBANK,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1136,UNIONBANK,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1137,UNIONBANK,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1138,UNIONBANK,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1139,UNIONBANK,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1140,UNIONBANK,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1141,UNIONBANK,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1142,UNIONBANK,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1143,UNIONBANK,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1157,ULTRACEMCO,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1158,ULTRACEMCO,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1159,ULTRACEMCO,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1160,ULTRACEMCO,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1161,ULTRACEMCO,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1162,ULTRACEMCO,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1163,ULTRACEMCO,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1164,ULTRACEMCO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1165,ULTRACEMCO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1166,ULTRACEMCO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1167,ULTRACEMCO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1168,ULTRACEMCO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,balancesheet,1169,ULTRACEMCO,Sep 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,127,AGTL,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,128,AGTL,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,129,AGTL,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,130,AGTL,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,131,AGTL,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,132,AGTL,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,133,AGTL,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1099,ULTRACEMCO,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1100,ULTRACEMCO,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1101,ULTRACEMCO,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1102,ULTRACEMCO,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1103,ULTRACEMCO,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1104,ULTRACEMCO,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1105,ULTRACEMCO,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1106,ULTRACEMCO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1107,ULTRACEMCO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1108,ULTRACEMCO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1109,ULTRACEMCO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1110,ULTRACEMCO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1111,UNIONBANK,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1112,UNIONBANK,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1113,UNIONBANK,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1114,UNIONBANK,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1115,UNIONBANK,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1116,UNIONBANK,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1117,UNIONBANK,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1118,UNIONBANK,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1119,UNIONBANK,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1120,UNIONBANK,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1121,UNIONBANK,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1122,UNIONBANK,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1123,UNITDSPR,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1124,UNITDSPR,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1125,UNITDSPR,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1126,UNITDSPR,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1127,UNITDSPR,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1128,UNITDSPR,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1129,UNITDSPR,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1130,UNITDSPR,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1131,UNITDSPR,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1132,UNITDSPR,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1133,UNITDSPR,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1134,UNITDSPR,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1135,VBL,Dec 2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1136,VBL,Dec 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1137,VBL,Dec 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1138,VBL,Dec 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1139,VBL,Dec 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1140,VBL,Dec 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1141,VBL,Dec 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1142,VBL,Dec 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1143,VBL,Dec 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1144,VBL,Dec 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1145,VBL,Dec 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1146,VBL,Dec 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1147,VEDL,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1148,VEDL,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1149,VEDL,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1150,VEDL,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1151,VEDL,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1152,VEDL,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1153,VEDL,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1154,VEDL,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1155,VEDL,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1156,VEDL,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1157,VEDL,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1158,VEDL,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1159,WIPRO,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1160,WIPRO,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1161,WIPRO,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1162,WIPRO,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1163,WIPRO,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1164,WIPRO,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1165,WIPRO,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1166,WIPRO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1167,WIPRO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1168,WIPRO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1169,WIPRO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1170,WIPRO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1171,ZOMATO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1172,ZOMATO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1173,ZOMATO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1174,ZOMATO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1175,ZOMATO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1176,ZYDUSLIFE,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1177,ZYDUSLIFE,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1178,ZYDUSLIFE,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1179,ZYDUSLIFE,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1180,ZYDUSLIFE,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1181,ZYDUSLIFE,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1182,ZYDUSLIFE,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1183,ZYDUSLIFE,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1184,ZYDUSLIFE,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1185,ZYDUSLIFE,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1186,ZYDUSLIFE,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,cashflow,1187,ZYDUSLIFE,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1165,ULTRACEMCO,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1166,ULTRACEMCO,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1167,ULTRACEMCO,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1168,ULTRACEMCO,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1169,ULTRACEMCO,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1170,ULTRACEMCO,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1171,ULTRACEMCO,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1172,ULTRACEMCO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1173,ULTRACEMCO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1174,ULTRACEMCO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1175,ULTRACEMCO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1176,ULTRACEMCO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1177,ULTRACEMCO,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1178,UNIONBANK,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1179,UNIONBANK,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1180,UNIONBANK,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1181,UNIONBANK,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1182,UNIONBANK,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1183,UNIONBANK,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1184,UNIONBANK,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1185,UNIONBANK,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1186,UNIONBANK,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1187,UNIONBANK,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1188,UNIONBANK,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1189,UNIONBANK,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1190,UNIONBANK,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1191,UNITDSPR,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1192,UNITDSPR,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1193,UNITDSPR,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1194,UNITDSPR,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1195,UNITDSPR,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1196,UNITDSPR,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1197,UNITDSPR,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1198,UNITDSPR,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1199,UNITDSPR,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1200,UNITDSPR,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1201,UNITDSPR,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1202,UNITDSPR,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1203,UNITDSPR,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1204,VBL,Dec 2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1205,VBL,Dec 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1206,VBL,Dec 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1207,VBL,Dec 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1208,VBL,Dec 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1209,VBL,Dec 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1210,VBL,Dec 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1211,VBL,Dec 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1212,VBL,Dec 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1213,VBL,Dec 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1214,VBL,Dec 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1215,VBL,Dec 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1216,VBL,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1217,VEDL,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1218,VEDL,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1219,VEDL,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1220,VEDL,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1221,VEDL,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1222,VEDL,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1223,VEDL,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1224,VEDL,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1225,VEDL,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1226,VEDL,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1227,VEDL,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1228,VEDL,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1229,VEDL,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1230,WIPRO,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1231,WIPRO,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1232,WIPRO,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1233,WIPRO,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1234,WIPRO,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1235,WIPRO,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1236,WIPRO,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1237,WIPRO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1238,WIPRO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1239,WIPRO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1240,WIPRO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1241,WIPRO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1242,WIPRO,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1243,ZOMATO,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1244,ZOMATO,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1245,ZOMATO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1246,ZOMATO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1247,ZOMATO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1248,ZOMATO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1249,ZOMATO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1250,ZOMATO,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1251,ZYDUSLIFE,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1252,ZYDUSLIFE,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1253,ZYDUSLIFE,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1254,ZYDUSLIFE,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1255,ZYDUSLIFE,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1256,ZYDUSLIFE,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1257,ZYDUSLIFE,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1258,ZYDUSLIFE,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1259,ZYDUSLIFE,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1260,ZYDUSLIFE,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1261,ZYDUSLIFE,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1262,ZYDUSLIFE,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,profitandloss,1263,ZYDUSLIFE,TTM,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1149,ULTRACEMCO,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1150,ULTRACEMCO,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1151,ULTRACEMCO,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1152,ULTRACEMCO,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1153,ULTRACEMCO,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1154,ULTRACEMCO,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1155,ULTRACEMCO,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1156,ULTRACEMCO,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1157,ULTRACEMCO,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1158,ULTRACEMCO,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1159,ULTRACEMCO,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1160,ULTRACEMCO,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1161,UNIONBANK,Mar 2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1162,UNIONBANK,Mar 2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1163,UNIONBANK,Mar 2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1164,UNIONBANK,Mar 2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1165,UNIONBANK,Mar 2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1166,UNIONBANK,Mar 2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1167,UNIONBANK,Mar 2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1168,UNIONBANK,Mar 2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1169,UNIONBANK,Mar 2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1170,UNIONBANK,Mar 2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1171,UNIONBANK,Mar 2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,financial_ratios,1172,UNIONBANK,Mar 2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1458,ULTRACEMCO,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1459,ULTRACEMCO,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1460,ULTRACEMCO,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1461,ULTRACEMCO,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1462,ULTRACEMCO,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1463,ULTRACEMCO,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1464,ULTRACEMCO,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1465,ULTRACEMCO,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1466,ULTRACEMCO,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1467,ULTRACEMCO,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1468,ULTRACEMCO,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1469,ULTRACEMCO,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1470,ULTRACEMCO,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1471,ULTRACEMCO,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1472,ULTRACEMCO,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1473,ULTRACEMCO,2009,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1474,UNIONBANK,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1475,UNIONBANK,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1476,UNIONBANK,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1477,UNIONBANK,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1478,UNIONBANK,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1479,UNIONBANK,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1480,UNIONBANK,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1481,UNIONBANK,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1482,UNIONBANK,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1483,UNIONBANK,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1484,UNIONBANK,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1485,UNIONBANK,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1486,UNIONBANK,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1487,UNIONBANK,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1488,UNIONBANK,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1489,UNIONBANK,2009,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1490,UNITDSPR,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1491,UNITDSPR,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1492,UNITDSPR,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1493,UNITDSPR,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1494,UNITDSPR,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1495,UNITDSPR,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1496,UNITDSPR,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1497,UNITDSPR,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1498,UNITDSPR,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1499,UNITDSPR,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1500,UNITDSPR,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1501,UNITDSPR,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1502,UNITDSPR,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1503,UNITDSPR,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1504,UNITDSPR,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1505,UNITDSPR,2009,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1506,VBL,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1507,VBL,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1508,VBL,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1509,VBL,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1510,VBL,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1511,VBL,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1512,VBL,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1513,VBL,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1514,VBL,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1515,VBL,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1516,VBL,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1517,VBL,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1518,VBL,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1519,VBL,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1520,VBL,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1521,VBL,2009,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1522,VEDL,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1523,VEDL,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1524,VEDL,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1525,VEDL,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1526,VEDL,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1527,VEDL,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1528,VEDL,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1529,VEDL,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1530,VEDL,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1531,VEDL,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1532,VEDL,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1533,VEDL,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1534,VEDL,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1535,VEDL,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1536,VEDL,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1537,VEDL,2009,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1538,WIPRO,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1539,WIPRO,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1540,WIPRO,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1541,WIPRO,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1542,WIPRO,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1543,WIPRO,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1544,WIPRO,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1545,WIPRO,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1546,WIPRO,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1547,WIPRO,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1548,WIPRO,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1549,WIPRO,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1550,WIPRO,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1551,WIPRO,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1552,WIPRO,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1553,WIPRO,2009,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1554,ZOMATO,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1555,ZOMATO,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1556,ZOMATO,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1557,ZOMATO,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1558,ZOMATO,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1559,ZOMATO,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1560,ZOMATO,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1561,ZOMATO,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1562,ZOMATO,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1563,ZOMATO,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1564,ZOMATO,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1565,ZOMATO,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1566,ZOMATO,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1567,ZOMATO,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1568,ZOMATO,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1569,ZOMATO,2009,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1570,ZYDUSLIFE,2024,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1571,ZYDUSLIFE,2023,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1572,ZYDUSLIFE,2022,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1573,ZYDUSLIFE,2021,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1574,ZYDUSLIFE,2020,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1575,ZYDUSLIFE,2019,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1576,ZYDUSLIFE,2018,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1577,ZYDUSLIFE,2017,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1578,ZYDUSLIFE,2016,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1579,ZYDUSLIFE,2015,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1580,ZYDUSLIFE,2014,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1581,ZYDUSLIFE,2013,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1582,ZYDUSLIFE,2012,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1583,ZYDUSLIFE,2011,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1584,ZYDUSLIFE,2010,Company ID not found in master
+DQ02,Company ID exists in master,ERROR,documents,1585,ZYDUSLIFE,2009,Company ID not found in master
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,ASIANPAINT,Sep 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2013,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2014,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2015,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2016,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2017,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2018,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2019,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2020,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2021,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2022,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2023,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,PNB,Mar 2024,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,POWERGRID,Sep 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,balancesheet,,TECHM,Sep 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2014,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2014,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2015,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2015,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2016,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2016,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2017,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2017,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2018,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2018,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2019,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2019,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2020,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2020,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2021,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2021,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2022,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2022,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2023,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2023,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,ABB,Mar 2024,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,cashflow,,ABB,Mar 2024,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,cashflow,,BAJAJ-AUTO,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,profitandloss,,ADANIPORTS,TTM,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2014,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2014,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2015,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2015,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2016,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2016,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2017,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2017,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2018,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2018,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2019,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2019,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2020,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2020,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2021,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2021,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2022,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2022,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2023,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2023,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ABB,Mar 2024,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,financial_ratios,,ABB,Mar 2024,Conflicting duplicate records require review
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ADANIPORTS,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,ASIANPAINT,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,BAJAJ-AUTO,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2013,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2014,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2015,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2016,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2017,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2018,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2019,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2020,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2021,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2022,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2023,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,PNB,Mar 2024,5 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,POWERGRID,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2013,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2014,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2015,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2016,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2017,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2018,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2019,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2020,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2021,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2022,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2023,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,financial_ratios,,TECHM,Mar 2024,2 records share company-period key
+DQ05,Duplicate company-period keys,WARNING,documents,,HAL,2011,2 records share company-period key
+DQ06,Conflicting duplicate records,WARNING,documents,,HAL,2011,Conflicting duplicate records require review
+DQ07,Required numeric values,WARNING,cashflow,488,HDFCLIFE,Mar 2013,operating_activity is null
+DQ07,Required numeric values,WARNING,cashflow,488,HDFCLIFE,Mar 2013,investing_activity is null
+DQ07,Required numeric values,WARNING,cashflow,488,HDFCLIFE,Mar 2013,financing_activity is null
+DQ07,Required numeric values,WARNING,cashflow,488,HDFCLIFE,Mar 2013,net_cash_flow is null
+DQ07,Required numeric values,WARNING,cashflow,489,HDFCLIFE,Mar 2014,operating_activity is null
+DQ07,Required numeric values,WARNING,cashflow,489,HDFCLIFE,Mar 2014,investing_activity is null
+DQ07,Required numeric values,WARNING,cashflow,489,HDFCLIFE,Mar 2014,financing_activity is null
+DQ07,Required numeric values,WARNING,cashflow,489,HDFCLIFE,Mar 2014,net_cash_flow is null
+DQ10,Cash flow reconciliation,WARNING,cashflow,1096,TVSMOTOR,Mar 2022,Cash flow difference: -660.0
+DQ12,OHLC relationships are valid,WARNING,stock_prices,30,ABB,2022-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,75,ADANIENSOL,2021-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,83,ADANIENSOL,2021-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,102,ADANIENSOL,2023-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,129,ADANIENT,2020-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,144,ADANIENT,2021-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,177,ADANIENT,2024-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,194,ADANIGREEN,2021-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,212,ADANIGREEN,2022-08-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,253,ADANIPORTS,2021-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,342,ADANIPOWER,2023-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,395,AMBUJACEM,2022-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,426,APOLLOHOSP,2020-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,444,APOLLOHOSP,2021-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,466,APOLLOHOSP,2023-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,499,ASIANPAINT,2021-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,502,ASIANPAINT,2021-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,567,ATGL,2022-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,568,ATGL,2022-04-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,709,BAJAJ-AUTO,2024-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,726,BAJAJFINSV,2020-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,733,BAJAJFINSV,2021-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,774,BAJAJFINSV,2024-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,853,BAJFINANCE,2021-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,894,BAJFINANCE,2024-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,895,BAJFINANCE,2024-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,972,BEL,2020-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1048,BHARTIARTL,2022-04-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1061,BHARTIARTL,2023-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1116,BHEL,2022-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1269,BRITANNIA,2020-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1293,BRITANNIA,2022-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1323,CANBK,2020-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1361,CANBK,2023-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1416,CHOLAFIN,2022-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1439,CHOLAFIN,2024-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1447,CIPLA,2020-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1588,DABUR,2022-04-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1624,DIVISLAB,2020-04-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1625,DIVISLAB,2020-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1707,DLF,2022-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1738,DLF,2024-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1884,EICHERMOT,2021-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1895,EICHERMOT,2022-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,1939,GAIL,2021-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2067,GRASIM,2022-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2219,HAVELLS,2024-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2269,HCLTECH,2024-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2274,HCLTECH,2024-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2310,HDFCBANK,2022-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2324,HDFCBANK,2023-08-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2341,HDFCLIFE,2020-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2418,HEROMOTOCO,2021-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2433,HEROMOTOCO,2022-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2504,HINDALCO,2023-08-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2550,HINDUNILVR,2022-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2571,HINDUNILVR,2024-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2576,HINDUNILVR,2024-08-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2690,ICICIGI,2024-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2708,ICICIPRULI,2020-08-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2786,INDIGO,2022-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2847,INDUSINDBK,2022-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2901,INFY,2021-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2966,IOC,2022-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,2972,IOC,2022-08-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3029,IRCTC,2022-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3037,IRCTC,2023-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3054,IRCTC,2024-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3066,IRFC,2020-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3075,IRFC,2021-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3114,IRFC,2024-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3182,JINDALSTEL,2020-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3191,JINDALSTEL,2020-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3221,JINDALSTEL,2023-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3266,JIOFIN,2022-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3288,JIOFIN,2023-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3289,JIOFIN,2024-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3300,JIOFIN,2024-12-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3311,JSWENERGY,2020-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3327,JSWENERGY,2022-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3340,JSWENERGY,2023-04-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3342,JSWENERGY,2023-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3345,JSWENERGY,2023-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3353,JSWENERGY,2024-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3463,KOTAKBANK,2023-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3487,LICI,2020-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3639,LT,2023-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3658,LT,2024-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3795,MARUTI,2021-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3845,MOTHERSON,2020-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3880,MOTHERSON,2023-04-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3950,NAUKRI,2024-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,3997,NESTLEIND,2023-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4067,NHPC,2023-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4170,ONGC,2022-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4234,PFC,2022-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4246,PFC,2023-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4297,PIDILITIND,2023-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4350,PNB,2022-06-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4439,POWERGRID,2024-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4445,RECLTD,2020-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4455,RECLTD,2021-03-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4534,RELIANCE,2022-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4555,RELIANCE,2024-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4639,SBIN,2021-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4694,SHREECEM,2021-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4727,SHREECEM,2023-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4737,SHREECEM,2024-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4738,SHREECEM,2024-10-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4766,SHRIRAMFIN,2022-02-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4771,SHRIRAMFIN,2022-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4793,SHRIRAMFIN,2024-05-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,4819,SIEMENS,2021-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,5123,TATASTEEL,2021-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,5215,TCS,2024-07-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,5341,TORNTPHARM,2020-01-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,5375,TORNTPHARM,2022-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,5385,TORNTPHARM,2023-09-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,5399,TORNTPHARM,2024-11-01,Invalid OHLC relationship
+DQ12,OHLC relationships are valid,WARNING,stock_prices,5447,TRENT,2023-11-01,Invalid OHLC relationship

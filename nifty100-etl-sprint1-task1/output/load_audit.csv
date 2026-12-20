@@ -1,0 +1,13 @@
+source_file,table_name,header_row,row_count,column_count,status,loaded_at_utc,error
+analysis.xlsx,analysis,2,20,6,LOADED,2026-11-30T17:32:20+00:00,
+balancesheet.xlsx,balancesheet,2,1312,13,LOADED,2026-11-30T17:32:20+00:00,
+cashflow.xlsx,cashflow,2,1187,7,LOADED,2026-11-30T17:32:20+00:00,
+companies.xlsx,companies,2,92,12,LOADED,2026-11-30T17:32:20+00:00,
+documents.xlsx,documents,2,1585,4,LOADED,2026-11-30T17:32:20+00:00,
+profitandloss.xlsx,profitandloss,2,1276,15,LOADED,2026-11-30T17:32:20+00:00,
+prosandcons.xlsx,prosandcons,2,16,4,LOADED,2026-11-30T17:32:20+00:00,
+financial_ratios.xlsx,financial_ratios,1,1184,16,LOADED,2026-11-30T17:32:20+00:00,
+market_cap.xlsx,market_cap,1,552,9,LOADED,2026-11-30T17:32:20+00:00,
+peer_groups.xlsx,peer_groups,1,56,4,LOADED,2026-11-30T17:32:20+00:00,
+sectors.xlsx,sectors,1,92,6,LOADED,2026-11-30T17:32:20+00:00,
+stock_prices.xlsx,stock_prices,1,5520,9,LOADED,2026-11-30T17:32:20+00:00,

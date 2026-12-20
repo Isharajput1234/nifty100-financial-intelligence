@@ -1,0 +1,10 @@
+﻿source_company_id,mapping_status,target_company_id,evidence
+ZYDUSLIFE,UNRESOLVED,,Historical company reference; master entry absent
+ZOMATO,UNRESOLVED,,Historical company reference; master entry absent
+WIPRO,UNRESOLVED,,Historical company reference; master entry absent
+VEDL,UNRESOLVED,,Historical company reference; master entry absent
+UNITDSPR,UNRESOLVED,,Historical company reference; master entry absent
+UNIONBANK,UNRESOLVED,,Historical company reference; master entry absent
+ULTRACEMCO,UNRESOLVED,,Historical company reference; master entry absent
+AGTL,CANDIDATE_ATGL,ATGL,Possible ticker typo; requires source verification
+VBL,UNRESOLVED,,Historical company reference; master entry absent

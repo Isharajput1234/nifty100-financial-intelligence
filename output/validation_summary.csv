@@ -1,0 +1,17 @@
+﻿rule_id,rule_name,severity,checked,failed,passed
+DQ01,Required company_id,ERROR,12616,0,12616
+DQ02,Company ID exists in master,ERROR,12616,432,12184
+DQ03,Required reporting period,ERROR,12616,0,12616
+DQ04,Valid reporting period format,ERROR,12616,0,12616
+DQ05,Duplicate company-period keys,WARNING,12616,171,12445
+DQ06,Conflicting duplicate records,WARNING,171,23,148
+DQ07,Required numeric values,WARNING,32556,8,32548
+DQ08,Numeric values are finite,ERROR,32548,0,32548
+DQ09,Balance sheet reconciliation,WARNING,1312,0,1312
+DQ10,Cash flow reconciliation,WARNING,1187,1,1186
+DQ11,Stock prices are positive,ERROR,22080,0,22080
+DQ12,OHLC relationships are valid,WARNING,5520,120,5400
+DQ13,Trading volume is non-negative,ERROR,5520,0,5520
+DQ14,Market capitalization is positive,WARNING,552,0,552
+DQ15,Sector and peer references resolve,ERROR,148,0,148
+DQ16,ETL audit counts match,ERROR,12,0,12
