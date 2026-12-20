@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nifty 100 Financial Intelligence Platform
 
 A data analytics platform for exploring financial performance, profitability, balance-sheet strength, cash flows, valuation metrics, and stock-screening insights for companies in the Nifty 100 universe.
@@ -331,3 +332,7 @@ Potential future improvements include:
 This project is developed for educational, analytical, and research purposes.
 
 The financial metrics and screening results are derived from available source datasets and may contain limitations or inaccuracies. They should not be treated as personalized financial advice or as a substitute for independent investment research.
+=======
+# nifty100-financial-intelligence
+End-to-end financial analytics platform using Python, SQL, Streamlit, FastAPI and Machine Learning.
+>>>>>>> f623d1babdca979188e126e1199529e610b20574
